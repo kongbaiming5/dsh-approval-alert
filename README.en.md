@@ -59,7 +59,7 @@ for configuration.
 - Multiple pending requests share one cadence.
 - TCC prompts have a `systemPromptTimeoutMs` safety cap (10 minutes by default).
 - Admin password sheets stop when you cancel or authenticate, with a
-  `privilegePromptTimeoutMs` cap (3 minutes by default).
+  `privilegePromptTimeoutMs` cap (1 minute by default).
 
 ## Install
 
@@ -118,7 +118,7 @@ The row config page exposes:
 | macOS system prompts | on | DSH-triggered TCC dialogs |
 | System-prompt safety cap | `600000` | milliseconds; 0 disables the cap |
 | macOS admin password sheets | on | `SecurityAgent` sheets from `sudo`, `sfltool`, installers |
-| Password-sheet safety cap | `180000` | milliseconds; stops on cancel or success |
+| Password-sheet safety cap | `60000` | milliseconds; stops on cancel or success |
 | Notification language | `zh` | Chinese / English |
 | Trace file | empty | e.g. `/tmp/dsh-approval-alert.log` |
 

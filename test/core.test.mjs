@@ -203,3 +203,7 @@ test('DSH_APPROVAL_ALERT_NO_SOUND suppresses playback', () => {
     else process.env.DSH_APPROVAL_ALERT_NO_SOUND = previous
   }
 })
+
+test('privilege safety cap defaults to one minute', () => {
+  assert.equal(DEFAULTS.privilegePromptTimeoutMs, 60000)
+})

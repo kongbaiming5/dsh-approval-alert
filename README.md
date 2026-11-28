@@ -49,7 +49,7 @@ macOS 权限弹窗只处理 TCC identity 为 `com.deepseek.dsh` / `DeepSeek Harn
 - 你点允许/拒绝、回答问题，或系统弹窗返回结果后，立即停止。
 - 多个请求共用一条节奏，全部处理完才停。
 - macOS 权限弹窗另有 `systemPromptTimeoutMs` 安全上限（默认 10 分钟），防止日志漏掉结果时无限响。
-- 管理员密码弹窗在点「取消」或输入密码通过后立即停，另有 `privilegePromptTimeoutMs` 上限（默认 3 分钟）。
+- 管理员密码弹窗在点「取消」或输入密码通过后立即停，另有 `privilegePromptTimeoutMs` 上限（默认 1 分钟）。
 
 ## 安装
 
@@ -111,7 +111,7 @@ dsh plugin --profile desktop add github:kongbaiming5/dsh-approval-alert
 | macOS 系统权限弹窗 | 开 | DSH 触发的 TCC 弹窗 |
 | 系统弹窗安全上限 | `600000` | 毫秒；0 表示不自动停止 |
 | macOS 管理员密码弹窗 | 开 | `SecurityAgent` 的提权表单（`sudo`、`sfltool`、安装器） |
-| 密码弹窗安全上限 | `180000` | 毫秒；点取消/通过后立即停 |
+| 密码弹窗安全上限 | `60000` | 毫秒；点取消/通过后立即停 |
 | 通知语言 | `zh` | 中文 / English |
 | 诊断日志文件 | 空 | 例如 `/tmp/dsh-approval-alert.log` |
 
